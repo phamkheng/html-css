@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Học Viện Lập Trình DACA</title>
+  <link rel="stylesheet" href="style5.css">
+  <script>
+    // Script cuộn lên đầu trang
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+</head>
+<body>
+
+  <!-- Thanh điều hướng -->
+ <header class="navbar">
+  <div class="navbar-top">
+    <div class="logo">
+      🎓 <span>Học Viện Lập Trình DACA</span>
+    </div>
+  </div>
+  <nav class="nav-links">
+    <a href="#">Trang chủ</a>
+    <a href="#">Khóa học</a>
+    <a href="#">Học viên</a>
+    <a href="#">Giới thiệu</a>
+    <a href="#">Liên hệ</a>
+  </nav>
+</header>
+
+
+  <!-- Phần chính -->
+  <section class="hero">
+    <h1>Khởi đầu sự nghiệp lập trình của bạn</h1>
+    <p>Tham gia các khóa học chất lượng cao với đội ngũ giảng viên giàu kinh nghiệm</p>
+    <button class="btn-explore">Khám phá khóa học</button>
+  </section>
+
+  <!-- Khóa học nổi bật -->
+  <section class="featured-courses">
+    <h2>Khóa học nổi bật</h2>
+    <br>
+    <br>
+    <!-- Nội dung khóa học sẽ thêm sau -->
+    <div class="course-card">
+    <h3>Front-end Development</h3>
+    
+    <div class="course-tags">
+      <span class="tag">3 tháng</span>
+      <span class="tag">Cơ bản</span>
+      <span class="tag">Online/Offline</span>
+    </div>
+    
+    <p class="course-desc">
+      Học HTML, CSS, JavaScript từ cơ bản đến nâng cao. Xây dựng các website responsive và tương tác.
+    </p>
+
+    <p class="course-price">5.000.000 VNĐ</p>  
+  </div>
+
+<br>
+    <div class="course-card">
+    <h3>React.js Advanced</h3>
+   <div class="course-tags">
+      <span class="tag">2 tháng</span>
+      <span class="tag">Nâng Cao</span>
+      <span class="tag">Online</span>
+    </div>
+    
+    <p class="course-desc">
+      Chuyên sâu về React.js, Redux, Context API. Xây dựng Single Page Application hiện đại.
+    </p>
+
+    <p class="course-price">7.000.000 VNĐ</p>  
+  </div>
+<br>
+  <div class="course-card">
+    <h3>Full-stack Development</h3>
+   <div class="course-tags">
+      <span class="tag">6 tháng</span>
+      <span class="tag">Chuyên nghiệp<span>
+      <span class="tag">Offline</span>
+    </div>
+    
+    <p class="course-desc">
+      Trở thành Full-stack Developer với Node.js, Express, MongoDB, React và nhiều công nghệ khác.
+    </p>
+
+    <p class="course-price">12.000.000 VNĐ</p>  
+  </div>
+</section>
+
+  </section>
+
+<!--THANH TICH-->
+  <section class="stats-section">
+  <h2 class="stats-title">Thành tích của chúng tôi</h2>
+  <div class="stats-container">
+    <div class="stat-item">
+      <div class="stat-number">500+</div>
+      <div class="stat-label">Học viên tốt nghiệp</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">25+</div>
+      <div class="stat-label">Khóa học</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">95%</div>
+      <div class="stat-label">Tỷ lệ có việc làm</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">4.8/5</div>
+      <div class="stat-label">Đánh giá học viên</div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Nút cuộn lên đầu -->
+  <button class="scroll-top-btn" onclick="scrollToTop()">↑</button>
+
+<section class="student-section">
+  <h2 class="section-title">Danh sách học viên tiêu biểu</h2>
+  <div class="table-container">
+    <table class="student-table">
+      <thead>
+        <tr>
+          <th>Họ tên</th>
+          <th>Khóa học</th>
+          <th>Email</th>
+          <th>Số điện thoại</th>
+          <th>Tiến độ</th>
+          <th>Trạng thái</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Nguyễn Văn An</td>
+          <td>Front-end Development</td>
+          <td>nguyenvana@email.com</td>
+          <td>0901234567</td>
+          <td>85%</td>
+          <td><span class="status learning">Đang học</span></td>
+        </tr>
+        <tr>
+          <td>Trần Thị Bình</td>
+          <td>React.js Advanced</td>
+          <td>tranthib@email.com</td>
+          <td>0902345678</td>
+          <td>100%</td>
+          <td><span class="status done">Hoàn thành</span></td>
+        </tr>
+        <tr>
+          <td>Lê Văn Cường</td>
+          <td>Full-stack Development</td>
+          <td>levanc@email.com</td>
+          <td>0903456789</td>
+          <td>60%</td>
+          <td><span class="status learning">Đang học</span></td>
+        </tr>
+        <tr>
+          <td>Phạm Thị Dung</td>
+          <td>Front-end Development</td>
+          <td>phamthid@email.com</td>
+          <td>0904567890</td>
+          <td>0%</td>
+          <td><span class="status pending">Chờ bắt đầu</span></td>
+        </tr>
+        <tr>
+          <td>Hoàng Văn Em</td>
+          <td>React.js Advanced</td>
+          <td>hoangvane@email.com</td>
+          <td>0905678901</td>
+          <td>100%</td>
+          <td><span class="status done">Hoàn thành</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="why-daca">
+  <h2 class="section-title">Tại sao chọn DACA?</h2>
+  <ul class="reason-list">
+    <li>
+      <span class="icon">✔</span>
+      Giảng viên giàu kinh nghiệm với hơn 10 năm trong ngành
+    </li>
+    <li>
+      <span class="icon">✔</span>
+      Chương trình học cập nhật theo xu hướng công nghệ mới nhất
+    </li>
+    <li>
+      <span class="icon">✔</span>
+      Hỗ trợ tìm việc làm sau khi tốt nghiệp với mức lương hấp dẫn
+    </li>
+    <li>
+      <span class="icon">✔</span>
+      Học phí hợp lý, có thể trả góp 0% lãi suất
+    </li>
+    <li>
+      <span class="icon">✔</span>
+      Môi trường học tập chuyên nghiệp với trang thiết bị hiện đại
+    </li>
+    <li>
+      <span class="icon">✔</span>
+      Cộng đồng alumni mạnh mẽ hỗ trợ networking
+    </li>
+    <li>
+      <span class="icon">✔</span>
+      Chứng chỉ được công nhận bởi các doanh nghiệp hàng đầu
+    </li>
+  </ul>
+</section>
+
+<footer class="site-footer">
+  <p>© 2024 Học Viện Lập Trình DACA. Tất cả quyền được bảo lưu.</p>
+  <p>
+    Email: <a href="mailto:contact@daca.vn">contact@daca.vn</a> |
+    Hotline: <span class="hotline">0123 456 789</span>
+  </p>
+  <p>Địa chỉ: 123 Đường ABC, Quận 1, TP.HCM</p>
+
+</footer>
+
+
+</body>
+</html>
